@@ -8,7 +8,7 @@ card: Interface de console para o Windows 11, com acesso a jogos, áudio, grava�
 tags: Windows 11 · DualSense · Steam
 papel: Projeto pessoal, solo · produto e desenvolvimento
 periodo: Out.–nov. de 2026
-status: v3.0.0 candidata
+status: v3.1.0 candidata
 stack: C#, WPF, .NET Framework 4.8, Windows API, Steam, DualSense (HID), AMD ADLX, HWiNFO, RTSS, GitHub Actions, CodeQL
 repo: https://github.com/Sitr3n01/XGB_P
 ---
@@ -48,4 +48,4 @@ O modo de tela cheia do Windows 11 aproxima o PC da experiência de um console, 
 
 ## Status
 
-Candidata v3.0.0, com a validação física pendente. As funções estão implementadas, passaram no gate local e na CI do GitHub, e o aplicativo está em uso diário no meu computador, mas ainda não há release publicada. Foi feito para uma configuração e testado em um computador. Próximo passo: a matriz física no modo Xbox (Steam, DSX, jogos reais, TV).
+Candidata v3.1.0, com a validação física pendente. As funções estão implementadas, passaram no gate local e na CI do GitHub, e o aplicativo está em uso diário no meu computador, mas ainda não há release publicada. Foi feito para uma configuração e testado em um computador. Próximo passo: a matriz física no modo Xbox (Steam, DSX, jogos reais, TV).

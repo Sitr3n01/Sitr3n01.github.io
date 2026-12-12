@@ -33,9 +33,8 @@ T = {
     'lang_label': ('Idioma', 'Language'),
     'proj_dir': ('projetos', 'projects'),
     'title': ('Sitr3n — portfólio', 'Sitr3n — portfolio'),
-    'desc': ('Portfólio de José Gilberto (Sitr3n), desenvolvedor full-stack em Brasília: web, desktop, IA local e jogos.',
-             'Portfolio of José Gilberto (Sitr3n), a full-stack developer based in Brasília, Brazil: web, desktop, '
-             'local AI, and games.'),
+    'desc': ('Portfólio de José Gilberto (Sitr3n), desenvolvedor de software e jogos em Brasília: sistemas, ferramentas e infraestrutura de IA.',
+             'Portfolio of José Gilberto (Sitr3n), a software and game developer in Brasília, Brazil: systems, tools, and AI infrastructure.'),
 
     # navegação
     'nav_aria': ('Seções', 'Sections'),
@@ -54,19 +53,21 @@ T = {
 
     # home
     'hero': (['PENSO COMO ARTISTA.', 'CONSTRUO COMO ENGENHEIRO.'], ['I THINK LIKE AN ARTIST.', 'I BUILD LIKE AN ENGINEER.']),
+    'hero_role': ('Desenvolvedor de software e jogos', 'Software & Game Developer'),
     'hero_aria': ('Penso como artista. Construo como engenheiro.', 'I think like an artist. I build like an engineer.'),
     'manifesto': ('Do sistema invisível à interface que encanta. Engenharia, design e movimento em cada detalhe.',
                   'From the invisible system to the interface that delights. Engineering, design, and motion in every detail.'),
-    'about_intro': ('Desenvolvedor full-stack e formado em Jogos Digitais no IESB, em Brasília.',
-                    'Full-stack developer with a degree in Digital Games from IESB, in Brasília, Brazil.'),
-    'about_text': ('Da lógica que sustenta um sistema à interface que o torna intuitivo, desenvolvo produtos digitais com '
-                   'atenção à técnica e à experiência. Atuo com web, desktop e jogos e, durante sete meses no Brasília Game '
-                   'Hub, participei dos projetos Loopia e ExoBeast. A fotografia amplia minha perspectiva sobre estética, '
+    'about_intro': ('Desenvolvedor de software e jogos, formado em Jogos Digitais no IESB, em Brasília.',
+                    'Software and game developer with a degree in Digital Games from IESB, in Brasília, Brazil.'),
+    'about_text': ('Desenvolvo sistemas completos, ferramentas para desenvolvedores, infraestrutura de IA local e '
+                   'sistemas de gameplay, da arquitetura aos testes, deploy e operação. Minha experiência inclui '
+                   'plataformas web em produção, servidores em Go, aplicações desktop em Rust e C#, e multiplayer e gameplay em '
+                   'projetos Unity durante sete meses no Brasília Game Hub. A fotografia amplia minha perspectiva sobre estética, '
                    'composição e comunicação visual.',
-                   'From the logic that supports a system to the interface that makes it intuitive, I develop digital '
-                   'products with attention to both engineering and user experience. I work across web, desktop, and games, '
-                   'and during seven months at Brasília Game Hub I took part in the Loopia and ExoBeast projects. Photography '
-                   'broadens my perspective on aesthetics, composition, and visual communication.'),
+                   'I build complete software systems, developer tools, local AI infrastructure, and gameplay systems, '
+                   'from architecture to testing, deployment, and operations. My experience includes production web '
+                   'platforms, Go servers, Rust and C# desktop applications, and multiplayer and gameplay in Unity team projects during '
+                   'seven months at Brasília Game Hub. Photography broadens my perspective on aesthetics, composition, and visual communication.'),
     'stack_title': (['Stack', 'de trabalho'], ['Tech', 'stack']),
     'work_title': ('Projetos em destaque', 'Featured projects'),
     'work_all': ('Todos no GitHub +', 'All on GitHub +'),
@@ -132,8 +133,8 @@ MENU = (
 
 # cada item precisa aparecer em algum projeto do site; 10 itens = 2 linhas de 5 (ou 5 de 2), ver .sk-stack
 STACK = [('Python', ('Back-end', 'Back end')), ('Django + Wagtail', ('Web e CMS', 'Web and CMS')),
-         ('PostgreSQL', ('Dados', 'Data')), ('Go', ('Servidores', 'Servers')),
-         ('llama.cpp + MCP', ('IA local', 'Local AI')), ('C#', ('Jogos e desktop', 'Games and desktop')),
+         ('PostgreSQL', ('Dados', 'Data')), ('Go + llama.cpp', ('Servidores e IA local', 'Servers and local AI')),
+         ('Rust + Tauri', ('Desktop e agentes', 'Desktop and agents')), ('C#', ('Jogos e desktop', 'Games and desktop')),
          ('Unity 6', ('Jogos', 'Games')), ('Netcode + EOS', ('Multiplayer', 'Multiplayer')),
          ('three.js + GSAP', ('Movimento', 'Motion')), ('Docker + CI', ('Infra', 'Infrastructure'))]
 
@@ -142,13 +143,13 @@ STACK = [('Python', ('Back-end', 'Back end')), ('Django + Wagtail', ('Web e CMS'
 # iguais nos dois idiomas; um par (português, inglês) só onde muda.
 CHIPS = ['Django 5.2', 'Go', 'Unity 6', 'WPF', 'f/2.8',
          'Wagtail 7.4', 'llama.cpp', 'C#', 'DualSense', '1/250 s',
-         'SELECT *', 'MCP', 'NetworkObject', 'steam://', 'ISO 400',
+         'Rust', 'MCP', 'NetworkObject', 'steam://', 'ISO 400',
          'PostgreSQL', ('LLM local', 'local LLM'), 'EOS', 'HTMX', '35 mm',
-         'Django ORM', '127.0.0.1', 'FMOD', 'three.js', 'GSAP',
+         'ACP', '127.0.0.1', 'FMOD', 'three.js', 'GSAP',
          'docker compose up', '/v1/messages', 'NavMesh', 'CodeQL']
 
 # rótulos da órbita: (linhas, posição)
-AREA_LABELS = [((['Full-', 'stack'], ['Full-', 'stack']), 'left: 18%; top: 24%'),
+AREA_LABELS = [((['Sistemas', 'e web'], ['Systems', 'and web']), 'left: 18%; top: 24%'),
                ((['Jogos', 'Unity'], ['Unity', 'games']), 'left: 72%; top: 20%'),
                ((['IA', 'local'], ['Local', 'AI']), 'left: 76%; top: 66%'),
                ((['Foto-', 'grafia'], ['Photo-', 'graphy']), 'left: 26%; top: 70%')]

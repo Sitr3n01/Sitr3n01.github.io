@@ -4,7 +4,7 @@ card: A console-style interface for Windows 11 that gives controller access to g
 tags: Windows 11 · DualSense · Steam
 papel: Personal solo project · product and development
 periodo: Oct–Nov 2026
-status: v3.0.0 candidate
+status: v3.1.0 candidate
 ---
 
 A gaming hub designed for the controller. In the Xbox full screen experience on Windows 11, the DualSense PS button opens, on top of the game, the functions that previously required a mouse and keyboard.
@@ -42,4 +42,4 @@ The full screen experience on Windows 11 brings the PC closer to a console, but 
 
 ## Status
 
-Release candidate v3.0.0, with physical validation pending. The features are implemented and have passed both the local gate and CI on GitHub, and the application is in daily use on my computer, but no release has been published yet. It was built for one setup and tested on one computer. Next step: the physical test matrix in Xbox mode (Steam, DSX, real games, TV).
+Release candidate v3.1.0, with physical validation pending. The features are implemented and have passed both the local gate and CI on GitHub, and the application is in daily use on my computer, but no release has been published yet. It was built for one setup and tested on one computer. Next step: the physical test matrix in Xbox mode (Steam, DSX, real games, TV).

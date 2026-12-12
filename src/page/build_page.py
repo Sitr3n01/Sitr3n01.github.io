@@ -176,6 +176,7 @@ def hero(L):
     l1, l2 = L['hero']
     return f'''
 <section id="{L.id('hero')}" data-sk-view="hero" style="position: relative; min-height: 100vh; min-height: 100svh; display: flex; flex-direction: column; justify-content: flex-end; padding: 96px {PADX} 96px; box-sizing: border-box">
+<p data-sk-ui="3" style="margin: 0 0 16px; {CAP}; color: {INK}">{E(L['hero_role'])}</p>
 <h1 aria-label="{E(L['hero_aria'])}" style="margin: 0; font-weight: 400; font-size: clamp(36px, 5.4vw, 96px); line-height: 0.96; letter-spacing: -0.015em; text-transform: uppercase; color: {INK}">
 <span aria-hidden="true" style="display: block">{letters(l1)}</span>
 <span aria-hidden="true" style="display: block">{letters(l2)}</span>

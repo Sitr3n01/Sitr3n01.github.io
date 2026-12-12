@@ -119,7 +119,7 @@ async function ascTsuru(env) {
   return ascShape(ascSampleMesh(m, env.N, env.rnd), env.rnd, { view: { tilt: 0.42, spin: 0.5, face: 1.05 } }); // de três quartos: entre as asas abertas e o perfil
 }
 
-// ================================================================ 02 · Local AI Provider: gabinete → placa de vídeo → cadeado
+// ================================================================ 02 · Local AI: gabinete → placa de vídeo → cadeado
 function ascCase(env) {
   const m = ascMesh(), W = 0.46, H = 1, Dp = 0.96, x0 = -W / 2, x1 = W / 2, y0 = -H / 2, y1 = H / 2, z0 = -Dp / 2, z1 = Dp / 2;
   // casca: tampa, fundo, frente com dois filetes de luz e o botão, lateral fechada, traseira
@@ -558,7 +558,7 @@ function ascBall(env) { const m = ascMesh(); m.part((x, y) => fract(y * 5) < 0.1
 
 const ASC_PROJECTS = {
   'news-portal': { shapes: [ascMic, ascEarth, ascTsuru], trans: ['wave', 'scatter', 'scatter'] },
-  'local-ai-provider': { shapes: [ascCase, ascGpu, ascLock], trans: ['contain', 'contain', 'contain'] },
+  'local-ai': { shapes: [ascCase, ascGpu, ascLock], trans: ['contain', 'contain', 'contain'] },
   'xgb': { shapes: [ascMonitor, ascPad, ascSymbols], trans: ['scatter', 'wave', 'scatter'] },
   'loopia': { shapes: [ascCard, env => (env.ring = env.ring || ascRingMaker(env))(), env => env.ring()], trans: ['drop', 'seq', 'scatter'] },
   'exobeast': { shapes: [ascPlayers, ascNet, ascTower], trans: ['sync', 'implode', 'scatter'] },
